@@ -1,2 +1,5 @@
-requests>=2.31
-openpyxl>=3.1
+Flask>=3.1,<4
+requests>=2.32,<3
+python-dotenv>=1,<2
+openpyxl>=3.1,<4
+phonenumbers>=8.13,<10
